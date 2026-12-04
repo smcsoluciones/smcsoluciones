@@ -97,18 +97,6 @@ operación en producción.
 
 ---
 
-### Actividad
-
-<div align="center">
-
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=smcsoluciones&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&title_color=0a7cff&icon_color=0a7cff&text_color=444&bg_color=ffffff)
-
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=smcsoluciones&layout=compact&hide_border=true&title_color=0a7cff&text_color=444&bg_color=ffffff)
-
-</div>
-
----
-
 ### Contacto y enlaces
 
 [![Web SMC](https://img.shields.io/badge/SMC-smcsoluciones.com-0a7cff?style=flat-square&logo=googlechrome&logoColor=white)](https://www.smcsoluciones.com)
